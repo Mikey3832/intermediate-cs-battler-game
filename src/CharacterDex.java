@@ -3,6 +3,7 @@ public class CharacterDex {
     public static final Character[] ALL_CHARACTERS = {
             new Character("Carrot", 100, 1.0, 1, "GRASS", 1, 5),
             new Character("bitto", 110, 1.2, 2, "NORMAL", 13, 22),
+            new Character("htwoem", 150, 1.4, 1, "NORMAL", 19, 32),
     };
     public static final String[][] ALL_SPRITES = {
             new String[] {
@@ -22,7 +23,20 @@ public class CharacterDex {
                     "_ __-- ____-___. ", //Mikey
             },
             new String[] {
-                ""
+                "         .-. \\_/ .-.",
+                "         \\.-\\/=\\/.-/",
+                "      '-./___|=|___\\.-'",
+                "     .--| \\|/`\"`\\|/ |--.",
+                "    (((_)\\  .---.  /(_)))",
+                "     `\\ \\_`-.   .-'_/ /`_",
+                "       '.__       __.'(_))",
+                "           /     \\     //",
+                "          |       |__.'/",
+                "          \\       /--'`",
+                "jgs   .--,-' .--. '----.",
+                "     '----`--'  '--`----'" //Mikey, from ASCII art collection
+
+
                 
             }
     };
