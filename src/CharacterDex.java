@@ -2,7 +2,7 @@ public class CharacterDex {
     /* A collection of all available Characters in the game. */
     public static final Character[] ALL_CHARACTERS = {
             new Character("Carrot", 100, 1.0, 1, "GRASS", 1, 5),
-            new Character("bitto", 100, 1.0, 1, "NORMAL", 1, 5),
+            new Character("bitto", 110, 1.2, 2, "NORMAL", 13, 22),
     };
     public static final String[][] ALL_SPRITES = {
             new String[] {
@@ -19,7 +19,11 @@ public class CharacterDex {
                     "  |    --    /   ",
                     "/             l  ",
                     "_     _       __ ",
-                    "_ __-- ____-___. ", 
+                    "_ __-- ____-___. ", //Mikey
+            },
+            new String[] {
+                ""
+                
             }
     };
 
