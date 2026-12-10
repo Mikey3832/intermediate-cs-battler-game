@@ -34,7 +34,7 @@ public class CharacterDex {
                 "          |       |__.'/",
                 "          \\       /--'`",
                 "jgs   .--,-' .--. '----.",
-                "     '----`--'  '--`----'" //Mikey, from ASCII art collection
+                "     '----`--'  '--`----'" //Mikey, from ASCII art collection https://asciiart.website/art/6674
 
 
                 
